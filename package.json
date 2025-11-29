@@ -1,0 +1,33 @@
+{
+  "name": "mcp-movie",
+  "version": "1.0.0",
+  "description": "Movie Matchmaker MCP Server (IMDbot Edition)",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "node --loader ts-node/esm src/index.ts",
+    "test:scenario": "node --loader ts-node/esm test_scenario.ts"
+  },
+  "keywords": [
+    "mcp",
+    "movie",
+    "imdbot"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "axios": "^1.7.7",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/node": "^20.11.24",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
